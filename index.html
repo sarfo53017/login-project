@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form by George</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="longin_container">
+            <div class="login_title">
+                <span>Login</span>
+            </div>
+
+            <div class="input_wrapper">
+                <input type="text" id="user" class="input_field" required>
+                <label for="user" class="label">Username</label>
+                <i class="fa-regular fa-user icon"></i>
+            </div>
+
+            <div class="input_wrapper">
+                <input type="password" id="pass" class="input_field" minlength="6" maxlength="8" required>
+                <label for="pass" class="label">Password</label>
+                <i class="fa-solid fa-lock icon"></i>
+            </div>
+
+            <div class="remember-forget">
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember Me</label>
+                </div>
+                <div class="forget">
+                    <a href="#">Forget Password</a>
+                </div>
+            </div>
+
+             <div class="input_wrapper">
+                    <input type="submit" class="input submit" value="login">
+                </div>
+
+                <div class="signgup">
+                    <span>Dont have an account <a href="#">Sign Up</a></span>
+                </div>
+        </div>
+    </div>
+</body>
+</html>
